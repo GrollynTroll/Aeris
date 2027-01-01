@@ -1,61 +1,38 @@
-# Aeris
+<h1 align="center">Aeris</h1>
 
-**Aeris** is an Android download manager focused on organized downloads, queue control, and scheduling.
-
-This repository is the public release channel for Aeris APKs. It contains release notes and downloadable builds; the Android app's source code is maintained separately.
+<h4 align="center">An Android download manager with queues and scheduling.</h4>
 
 <p align="center">
-  <a href="https://github.com/GrollynTroll/Aeris-release/releases/latest">
-    <strong>Download the latest Aeris APK</strong>
-  </a>
-  ·
-  <a href="https://github.com/GrollynTroll/Aeris-release/releases">
-    All releases
-  </a>
+  <a href="https://github.com/GrollynTroll/Aeris/releases/latest"><img src="https://img.shields.io/github/v/release/GrollynTroll/Aeris" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/platform-Android-blue" alt="Platform: Android">
 </p>
 
-## Features
+## Table of Contents
 
-- **Download queue** — keep downloads organized and manage what runs next.
-- **Multi-connection downloading** — use segmented connections where the download server supports them.
-- **Planner** — schedule downloads instead of starting every task manually.
-- **Built-in update checks** — Aeris checks GitHub Releases directly; a separate Cloudflare Worker is not required for update checks.
-- **Release notes** — each published build includes its version and change list.
+- [What you can do](#what-you-can-do)
+- [Install](#install)
+- [Security](#security)
+- [License](#license)
 
-## Install Aeris
+## What you can do
 
-1. Open the [latest release](https://github.com/GrollynTroll/Aeris-release/releases/latest).
-2. Download the APK attached to that release.
-3. Open the downloaded APK on your Android device and follow Android's installation prompts.
-4. Launch Aeris.
+- Keep downloads organized in a queue and choose what runs next.
+- Download with multiple connections where the server supports it.
+- Schedule downloads with the Planner.
+- Check for updates inside the app.
 
-Only install APKs from the official Aeris release page.
+## Install
 
-## Update Aeris
+1. Download the APK from [**Releases**](https://github.com/GrollynTroll/Aeris/releases/latest).
+2. Open it on your Android phone.
 
-Use Aeris's built-in update check, or open the [Releases page](https://github.com/GrollynTroll/Aeris-release/releases) and install a newer APK manually.
+> [!WARNING]
+> Google Play Protect may warn you during installation. This is common for apps installed from outside the Play Store. Only install the APK from this repository's Releases page.
 
-## Latest release
+## Security
 
-| Detail | Value |
-| --- | --- |
-| Version | **v100578** |
-| Version code | `100578` |
-| APK | [Aeris-v100578.apk](https://github.com/GrollynTroll/Aeris-release/releases/download/v100578/Aeris-v100578.apk) |
-| Release notes | [View v100578](https://github.com/GrollynTroll/Aeris-release/releases/tag/v100578) |
+See the [security policy](SECURITY.md).
 
-**SHA-256**
+## License
 
-`9f7d8a805c0a3664a82058e57a57e98d493e94757122b47a34af1c9558033a2f`
-
-The checksum above is for the v100578 APK only. It will change with each new build.
-
-## Screenshots
-
-Real in-app screenshots are not included yet. This release repository currently has no published screenshot files, so this section will be updated when verified captures from the actual app are available.
-
-## About this repository
-
-- APK downloads are published under [GitHub Releases](https://github.com/GrollynTroll/Aeris-release/releases).
-- Version-specific changes are recorded in [CHANGELOG.md](CHANGELOG.md).
-- This repository is for distributing builds, not for hosting the app's source code.
+Copyright (c) 2026 GrollynTroll. All rights reserved. You may use the official releases for free. See [LICENSE](LICENSE).
